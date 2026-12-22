@@ -66,9 +66,12 @@
 
     \vspace{0.25cm}
     \section*{EXPERIENCE}
+    \textbf{Techcombank} \\
+    Fullstack Developer Intern \\
+    \textit{\color{gray} Nov 2026 -- Present} \\[0.25cm]
     \textbf{VNet Joint Stock Company} \\
     Backend Developer Intern \\
-    \textit{\color{gray} May 2024 -- Oct 2024 (5 mos)}
+    \textit{\color{gray} May 2026 -- Oct 2026 (5 mos)}
 
     \vspace{0.25cm}
     \section*{LANGUAGES}
@@ -98,10 +101,11 @@
 
     \section*{PROJECTS \& TECHNICAL RESEARCH}
 
-    \project{QUIC-Chat (vchat) - High-Performance E2EE Messaging}{VNet JSC}{Rust, QUIC (Quinn), Tokio, Rustls, SQLite, X25519/ChaCha20}
+    \project{\href{https://github.com/nguyen10t2/vi-share}{ViShare - Android Peer-to-Peer File Sharing}}{Personal}{Rust, Tokio, QUIC (Quinn), Kotlin, UniFFI, Wi-Fi Direct}
     \begin{itemize}
-        \item Architected E2EE messaging over single QUIC/UDP connections, multiplexing control, chat, presence datagrams, and file transfer with stream-priority QoS, achieving \textbf{$>$150 MB/s} with zero head-of-line blocking.
-        \item Engineered actor-based Tokio lifecycles with zero-copy \texttt{Bytes} slicing, backpressure, and Double-Ratchet/X25519 encryption.
+        \item Built an Android MVP for direct, bidirectional file sharing over Wi-Fi Direct, with QR pairing, QUIC/TLS, certificate fingerprint pinning, and BLAKE3 integrity checks.
+        \item Integrated the Rust core with Android through UniFFI; tested on physical devices, recording \textbf{205 Mbps} payload throughput in one transfer.
+        \item Implemented sequential transfer queuing, progress and speed reporting, and an Android foreground service to support transfers while the screen is off.
     \end{itemize}
     \vspace{0.15cm}
 
